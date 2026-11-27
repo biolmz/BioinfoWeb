@@ -4,5 +4,18 @@
     "description": "只写目标、方法和结果；完整代码、配置和运行记录都在 GitHub。",
     "updated": "2026-11-21"
   },
-  "items": []
+  "items": [
+    {
+      "id": "project-mwyzu1j31a",
+      "title": "罕见病数据导航",
+      "date": "2026-11",
+      "status": "进行中",
+      "tags": [],
+      "summary": "把中文病名、基因符号与编号，翻译成能直接命中 Orphanet / OMIM / GeneReviews / ClinVar / HPO 等权威源的检索式",
+      "highlights": [],
+      "repo": "https://rdinfo.biolmz.cn",
+      "demo": "https://rdinfo.biolmz.cn",
+      "featured": false
+    }
+  ]
 }
