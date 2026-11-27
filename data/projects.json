@@ -4,43 +4,5 @@
     "description": "只写目标、方法和结果；完整代码、配置和运行记录都在 GitHub。",
     "updated": "2026-11-21"
   },
-  "items": [
-    {
-      "id": "env-setup",
-      "title": "ceshi",
-      "date": "2026-04",
-      "status": "已完成",
-      "tags": [
-        "Bash",
-        "Conda",
-        "Linux"
-      ],
-      "summary": "在新服务器上用一条命令装好 conda、mamba 和常用工具，并写入 shell 配置；脚本可重复执行，不会覆盖已有环境，失败步骤可以单独重试。",
-      "highlights": [
-        "适配 zsh / bash",
-        "失败步骤单独重试",
-        "生成 environment 快照"
-      ],
-      "repo": "https://github.com/biolmz/bioinfo-env-setup"
-    },
-    {
-      "id": "website",
-      "title": "个人学习站 v2（本站）",
-      "date": "2026-11",
-      "status": "持续维护",
-      "tags": [
-        "HTML",
-        "CSS",
-        "JSON"
-      ],
-      "summary": "纯静态、无构建、数据放 JSON 的个人站。目标是以后加一篇笔记只需要改一个文件，不用重新排版；页面结构按信息架构拆成五个板块。",
-      "highlights": [
-        "5 个页面，hash 路由",
-        "深色 / 浅色主题",
-        "笔记与项目数据独立维护"
-      ],
-      "repo": "https://github.com/biolmz/biolmz.github.io",
-      "demo": "https://biolmz.github.io/"
-    }
-  ]
+  "items": []
 }
